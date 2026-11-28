@@ -1,5 +1,7 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+**跨基准故障诊断：** [CrossBench-100](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/0a336450501661efb6cdda13bb353d8cf88e44db/results/4b_history_20261128/CROSSBENCH_GAP.zh.md)。8,158道单原图题中1,937道五模型同题全错；从中筛100道多区域证据任务，五模型既有B5各0/100。100题为结果条件筛选，不能当作总体成绩；94题主集、59题计数/算术子集。
+
 ## 2026-11-28 · 4B 历史实验、SFT 和 13K 分源
 
 [全量历史曲线与数值日志](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/REPORT.zh.md) · [每个具体设计与运行](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/DESIGNS.zh.md) · [分源 ZwZ2/MME/VisualProbe 曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/source_13k_zwz2.png)。

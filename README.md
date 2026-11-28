@@ -1,5 +1,7 @@
 # VLM Caption Trajectories
 
+**2026-11-28 · 新发现的待验证 Gap：** [CrossBench-100：分散视觉证据搜集与整合](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/0a336450501661efb6cdda13bb353d8cf88e44db/results/4b_history_20261128/CROSSBENCH_GAP.zh.md)。横跨九项基准的100道同题五模型全错诊断样本，覆盖分散计数、跨图区算术、多对象比较与顺序搜索；94题主集，59题计数/算术。四个RL模型有53%–67%的困难轨迹达到B5五裁上限，机制仍需区分。
+
 **2026-11-28 · 4B 主线全历史数值归档**：从服务器抽取 447 个日志来源（361 个有数值记录），统一整理 SFT、13K ZwZ2、标准 GRPO、B4 各版、TreeOPO、DTPO 等旧线，逐文件记录原始日志 SHA、曲线和设计标签。 [全部曲线与日志](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/REPORT.zh.md) · [各具体设计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/DESIGNS.zh.md) · [设计索引 CSV](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/design_index.csv) · [冻结视觉训练主图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/frozen_13k_training.png)。
 
 

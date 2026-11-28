@@ -1,5 +1,7 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+**Potential gap：多区证据搜集与整合。** [CrossBench-100 报告及去标识统计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/0a336450501661efb6cdda13bb353d8cf88e44db/results/4b_history_20261128/CROSSBENCH_GAP.zh.md)显示共同失败覆盖多处计数、取数运算、比较、空间关系与顺序搜索。大量轨迹用满预算，但未证明是证据覆盖、跨轮保留/使用还是感知、计算或协议失误；B11待测。原题、图片与逐题轨迹留内部。
+
 ## 2026-11-28 · 历史日志归档限制
 
 [来源清单](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/source_inventory.csv)覆盖读取到的 447 个 4B 历史日志来源；361 个提取到数值，86 个缺数值或格式不匹配。历史别名与完成状态不是自动证明；未冻结和冻结视觉 GRPO 区分，B4 恢复/停止片段独立。TreeOPO 名义叶质量和物理 rollout 分母不同，不能直接将 Runner reward 当固定评测准确率；最新回读确认 TreeOPO 九项 B5 已完成（52.48%）；名义叶量与实际轨迹分开。B11 尚未纳入。只公开数值及源 SHA，不发布服务器原文、题面、图像、轨迹标识或权重。详见[设计与状态索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/DESIGNS.zh.md)。
