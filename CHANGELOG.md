@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-11-28 · B4/B1 行为样本库
+
+[设计仓固定报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b50e8908675e1cb75caf0bea43656b2b10d58fbe/results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)（commit b50e8908675e1cb75caf0bea43656b2b10d58fbe）。旧CrossBench-100补40正例/混合对照；题型切片并集887个唯一UID，保留完整正确与错误统计、实际框覆盖及协议行为。没有新推理或修改 gold。
+
 ## 2026-11-28 · CrossBench 共同失败诊断
 
 [报告与聚合表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/0a336450501661efb6cdda13bb353d8cf88e44db/results/4b_history_20261128/CROSSBENCH_GAP.zh.md)：设计库固定 commit `0a336450501661efb6cdda13bb353d8cf88e44db`。对既有九项B5五模型严格评分反查，筛得100道不同原图的共同失败诊断题（94题主集，59题计数/算术）。没有新评测，机制未验证。

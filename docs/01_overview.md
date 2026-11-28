@@ -1,5 +1,7 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+**B4/B1 观察×终答对照：** [联合样本库](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b50e8908675e1cb75caf0bea43656b2b10d58fbe/results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)；140道多区诊断题与正例、887题去重主库，原始完整题型切片和8,158道单图行为切片同时保留。TreeBench 405源图SHA完整核对，官方框局部覆盖与正确/错误的四格计数逐模型报告。
+
 **跨基准故障诊断：** [CrossBench-100](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/0a336450501661efb6cdda13bb353d8cf88e44db/results/4b_history_20261128/CROSSBENCH_GAP.zh.md)。8,158道单原图题中1,937道五模型同题全错；从中筛100道多区域证据任务，五模型既有B5各0/100。100题为结果条件筛选，不能当作总体成绩；94题主集、59题计数/算术子集。
 
 ## 2026-11-28 · 4B 历史实验、SFT 和 13K 分源
