@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-11-28 · Recover、协议关键词和完整 B5
+
+设计仓固定 commit `c0512d31215dd43af1631d864eb8f1b66089db07`：[当前方法谱系](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md)（明确几何、分段信用和采样等机制的重叠，及历史 STOP/Recover 的零训练诊断）；[逐题聚合 B5](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/B5_BEHAVIOR.zh.md)（41,480 条轨迹，关键词、裁图、成本、分榜与配对）。TreeOPO B5 终点已经核实；B11 待评。
+
 ## 2026-11-28 · 4B 历史曲线与各设计标签
 
 README、docs/01、docs/02 同步设计库固定 commit `9049f4f6022ec1165b61ff7baec65791e9cebedb`：[报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/REPORT.zh.md)、[方法标识](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/DESIGNS.zh.md)、[日志清单](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/source_inventory.csv)、[曲线总图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/frozen_13k_training.png)。只使用现存服务器结果，未重新训练或评测。

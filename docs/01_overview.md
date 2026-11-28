@@ -2,9 +2,11 @@
 
 ## 2026-11-28 · 4B 历史实验、SFT 和 13K 分源
 
-[全量历史曲线与数值日志](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/REPORT.zh.md) · [每个具体设计与运行](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/DESIGNS.zh.md) · [分源 ZwZ2/MME/VisualProbe 曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/source_13k_zwz2.png)。
+[全量历史曲线与数值日志](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/REPORT.zh.md) · [每个具体设计与运行](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/DESIGNS.zh.md) · [分源 ZwZ2/MME/VisualProbe 曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/source_13k_zwz2.png)。
 
-当前 SFT 为 4K 轨迹（ZwZ2 2,160、MME 1,840），13K RL 池为 ZwZ2 9,100、MME 2,000、VP 1,900；旧池和旧呈现口径单列。固定九项 B5 8,296 题：SFT 49.05% / 2.386 裁，冻结视觉标准 GRPO 54.12% / 3.316，B4 v5 53.53% / 3.394，CoordFull 54.01% / 3.648。TreeOPO 第 51 步训练已完成，但本次未找到全九项固定评测；[名义叶同题训练审计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/tree_nominal_matched.png)不等于下游评测。
+当前 SFT 为 4K 轨迹（ZwZ2 2,160、MME 1,840），13K RL 池为 ZwZ2 9,100、MME 2,000、VP 1,900；旧池和旧呈现口径单列。固定九项 B5 8,296 题：SFT 49.05% / 2.386 裁，冻结视觉标准 GRPO 54.12% / 3.316，B4 v5 53.53% / 3.394，CoordFull 54.01% / 3.648。TreeOPO 第 51 步训练和九项 B5 评测均已完成，52.48% / 3.657 裁；[名义叶同题训练审计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/tree_nominal_matched.png)不等于下游评测。
+
+[设计谱系与 Recover](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [0–5 裁次数、协议词 locate/re_examine/fallback/commit/abstain、HOLD/REVISE 与逐轮行为](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/B5_BEHAVIOR.zh.md)。五模型同键 41,480 条轨迹，385 个分片。首裁后第二轮各模型 re_examine 比例 SFT 55.92%、GRPO 63.20%、B4 v5 72.28%、CoordFull 76.22%、TreeOPO 87.20%；fallback 分别 6.76%、16.26%、5.10%、5.31%、2.71%。这些是声明频率而非实际恢复成功；B11 待独立评测。
 
 
 ## max2 · GRPO + 终点式 S v2（2026-11-05）
