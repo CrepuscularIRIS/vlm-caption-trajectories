@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-11-28 · 4B 历史曲线与各设计标签
+
+README、docs/01、docs/02 同步设计库固定 commit `9049f4f6022ec1165b61ff7baec65791e9cebedb`：[报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/REPORT.zh.md)、[方法标识](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/DESIGNS.zh.md)、[日志清单](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/source_inventory.csv)、[曲线总图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/frozen_13k_training.png)。只使用现存服务器结果，未重新训练或评测。
+
+
 ## 2026-11-06 · 进入更新拆解 R / P
 
 README 入口链接设计仓 `4fdb355989dd4b8c59336cf640433bdf110aad84` 的 results/entry_ab_20261106：GRPO 底座只改进入更新的组（R 回放补满、P 混合题追加一组），E1 两种口径、配对区间、训练曲线与成本。

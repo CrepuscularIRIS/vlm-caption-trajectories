@@ -1,5 +1,10 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-11-28 · 历史日志归档限制
+
+[来源清单](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/source_inventory.csv)覆盖读取到的 447 个 4B 历史日志来源；361 个提取到数值，86 个缺数值或格式不匹配。历史别名与完成状态不是自动证明；未冻结和冻结视觉 GRPO 区分，B4 恢复/停止片段独立。TreeOPO 名义叶质量和物理 rollout 分母不同，不能直接将 Runner reward 当固定评测准确率；尚未定位九项终点评测。只公开数值及源 SHA，不发布服务器原文、题面、图像、轨迹标识或权重。详见[设计与状态索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/DESIGNS.zh.md)。
+
+
 ## max2 · 本轮验收与限制（2026-11-05）
 
 - 原训练独立退出码、逐rank有限optimizer事件缺失；Step32、tracker32、七恢复文件非空不替代这些缺项。合并与E1各自独立exit0，2208唯一键、六条件GT/source与指定header字段核对通过；tokenizer regex警告保留，未改冻结评测。

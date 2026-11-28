@@ -1,5 +1,8 @@
 # VLM Caption Trajectories
 
+**2026-11-28 · 4B 主线全历史数值归档**：从服务器抽取 447 个日志来源（361 个有数值记录），统一整理 SFT、13K ZwZ2、标准 GRPO、B4 各版、TreeOPO、DTPO 等旧线，逐文件记录原始日志 SHA、曲线和设计标签。 [全部曲线与日志](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/REPORT.zh.md) · [各具体设计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/DESIGNS.zh.md) · [设计索引 CSV](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/design_index.csv) · [冻结视觉训练主图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/frozen_13k_training.png)。
+
+
 Qwen3-VL-4B 学习“先写简短证据 Caption，再按需裁图”的视觉推理：SFT 教会这个行为，RL 再优化准确率与观测成本之间的权衡。
 
 **状态（2026-10-24）：Probe 阶段，方法还没有定型。** 实验计划以导师要求的全量逐条对账为准（导师原话逐行、逐条对照、训练配置与任务缺口），之前的全部文档与记录已归档。

@@ -1,5 +1,12 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+## 2026-11-28 · 4B 历史实验、SFT 和 13K 分源
+
+[全量历史曲线与数值日志](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/REPORT.zh.md) · [每个具体设计与运行](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/DESIGNS.zh.md) · [分源 ZwZ2/MME/VisualProbe 曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/source_13k_zwz2.png)。
+
+当前 SFT 为 4K 轨迹（ZwZ2 2,160、MME 1,840），13K RL 池为 ZwZ2 9,100、MME 2,000、VP 1,900；旧池和旧呈现口径单列。固定九项 B5 8,296 题：SFT 49.05% / 2.386 裁，冻结视觉标准 GRPO 54.12% / 3.316，B4 v5 53.53% / 3.394，CoordFull 54.01% / 3.648。TreeOPO 第 51 步训练已完成，但本次未找到全九项固定评测；[名义叶同题训练审计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/9049f4f6022ec1165b61ff7baec65791e9cebedb/results/4b_history_20261128/tree_nominal_matched.png)不等于下游评测。
+
+
 ## max2 · GRPO + 终点式 S v2（2026-11-05）
 
 无SFT改动，A-SFT Qwen3-VL-4B；rl4k4096题，n8、32步、seed42、lr1e-6、max_grad_norm1。奖励`V·(Y+0.1·m·S)`后标准整组GRPO归一，S使用导师psi v2 max。相对GRPO+A，同时改变psi公式及索引口径（L1可判3077题，旧L2为3014题），不称单变量消融。运行身份为完整max2，不是早停max。
