@@ -1,5 +1,7 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+**快速混合 B11 已完成四组：** [独立报告及服务器聚合统计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe/results/4b_history_20261128/QUICK_MIXED_B11.zh.md)。严格 Micro 54.04/53.33/54.46/52.75%，Macro 58.17/56.69/58.08/56.34%，平均裁图3.92/3.98/4.93/5.02；保留 B5 原数值。真实 B11 占比约30.91/28.09/43.01/45.02%，不作统一预算效果结论。
+
 **B4/B1 观察×终答对照：** [联合样本库](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b50e8908675e1cb75caf0bea43656b2b10d58fbe/results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)；140道多区诊断题与正例、887题去重主库，原始完整题型切片和8,158道单图行为切片同时保留。TreeBench 405源图SHA完整核对，官方框局部覆盖与正确/错误的四格计数逐模型报告。
 
 **跨基准故障诊断：** [CrossBench-100](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/0a336450501661efb6cdda13bb353d8cf88e44db/results/4b_history_20261128/CROSSBENCH_GAP.zh.md)。8,158道单原图题中1,937道五模型同题全错；从中筛100道多区域证据任务，五模型既有B5各0/100。100题为结果条件筛选，不能当作总体成绩；94题主集、59题计数/算术子集。
@@ -10,7 +12,7 @@
 
 当前 SFT 为 4K 轨迹（ZwZ2 2,160、MME 1,840），13K RL 池为 ZwZ2 9,100、MME 2,000、VP 1,900；旧池和旧呈现口径单列。固定九项 B5 8,296 题：SFT 49.05% / 2.386 裁，冻结视觉标准 GRPO 54.12% / 3.316，B4 v5 53.53% / 3.394，CoordFull 54.01% / 3.648。TreeOPO 第 51 步训练和九项 B5 评测均已完成，52.48% / 3.657 裁；[名义叶同题训练审计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/tree_nominal_matched.png)不等于下游评测。
 
-[设计谱系与 Recover](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [0–5 裁次数、协议词 locate/re_examine/fallback/commit/abstain、HOLD/REVISE 与逐轮行为](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/B5_BEHAVIOR.zh.md)。五模型同键 41,480 条轨迹，385 个分片。首裁后第二轮各模型 re_examine 比例 SFT 55.92%、GRPO 63.20%、B4 v5 72.28%、CoordFull 76.22%、TreeOPO 87.20%；fallback 分别 6.76%、16.26%、5.10%、5.31%、2.71%。这些是声明频率而非实际恢复成功；B11 待独立评测。
+[设计谱系与 Recover](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [0–5 裁次数、协议词 locate/re_examine/fallback/commit/abstain、HOLD/REVISE 与逐轮行为](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/B5_BEHAVIOR.zh.md)。五模型同键 41,480 条轨迹，385 个分片。首裁后第二轮各模型 re_examine 比例 SFT 55.92%、GRPO 63.20%、B4 v5 72.28%、CoordFull 76.22%、TreeOPO 87.20%；fallback 分别 6.76%、16.26%、5.10%、5.31%、2.71%。这些是声明频率而非实际恢复成功；快速混合 B11 已单列；Formal B11 待核验。
 
 
 ## max2 · GRPO + 终点式 S v2（2026-11-05）

@@ -1,12 +1,14 @@
 # 实验细节与已知问题（2026-10-26 起）
 
-**待验证的具体行为 Gap：** [B4/B1 取证及用证对照](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b50e8908675e1cb75caf0bea43656b2b10d58fbe/results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)。视角转换、条件与操作、属性绑定应优先分离观察覆盖不足和后续用证错误；不把多裁、协议词或共同0分当作因果机制。证据不足仍答作为辅助，评分/标签歧义单独审计。B11与受控续写均未运行。
+**混合 B11 与 Formal B11 必须分开：** [四组快速混合补评](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe/results/4b_history_20261128/QUICK_MIXED_B11.zh.md)已核对服务器汇总；标准 GRPO TreeBench 混合49.88%、全量严格46.67%，相差3.21pp，大于 CoordFull 混合 Micro 的0.42pp领先。逐题正式、同口径结果未核验，不用 B5 诊断结果外推。
 
-**Potential gap：多区证据搜集与整合。** [CrossBench-100 报告及去标识统计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/0a336450501661efb6cdda13bb353d8cf88e44db/results/4b_history_20261128/CROSSBENCH_GAP.zh.md)显示共同失败覆盖多处计数、取数运算、比较、空间关系与顺序搜索。大量轨迹用满预算，但未证明是证据覆盖、跨轮保留/使用还是感知、计算或协议失误；B11待测。原题、图片与逐题轨迹留内部。
+**待验证的具体行为 Gap：** [B4/B1 取证及用证对照](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b50e8908675e1cb75caf0bea43656b2b10d58fbe/results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)。视角转换、条件与操作、属性绑定应优先分离观察覆盖不足和后续用证错误；不把多裁、协议词或共同0分当作因果机制。证据不足仍答作为辅助，评分/标签歧义单独审计。该诊断样本未做逐题 Formal B11/受控续写；四组总体混合 B11 已单列。
+
+**Potential gap：多区证据搜集与整合。** [CrossBench-100 报告及去标识统计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/0a336450501661efb6cdda13bb353d8cf88e44db/results/4b_history_20261128/CROSSBENCH_GAP.zh.md)显示共同失败覆盖多处计数、取数运算、比较、空间关系与顺序搜索。大量轨迹用满预算，但未证明是证据覆盖、跨轮保留/使用还是感知、计算或协议失误；该诊断集逐题 B11 待测，四组总体混合 B11 已单列。原题、图片与逐题轨迹留内部。
 
 ## 2026-11-28 · 历史日志归档限制
 
-[来源清单](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/source_inventory.csv)覆盖读取到的 447 个 4B 历史日志来源；361 个提取到数值，86 个缺数值或格式不匹配。历史别名与完成状态不是自动证明；未冻结和冻结视觉 GRPO 区分，B4 恢复/停止片段独立。TreeOPO 名义叶质量和物理 rollout 分母不同，不能直接将 Runner reward 当固定评测准确率；最新回读确认 TreeOPO 九项 B5 已完成（52.48%）；名义叶量与实际轨迹分开。B11 尚未纳入。只公开数值及源 SHA，不发布服务器原文、题面、图像、轨迹标识或权重。详见[设计与状态索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/DESIGNS.zh.md)。
+[来源清单](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/source_inventory.csv)覆盖读取到的 447 个 4B 历史日志来源；361 个提取到数值，86 个缺数值或格式不匹配。历史别名与完成状态不是自动证明；未冻结和冻结视觉 GRPO 区分，B4 恢复/停止片段独立。TreeOPO 名义叶质量和物理 rollout 分母不同，不能直接将 Runner reward 当固定评测准确率；最新回读确认 TreeOPO 九项 B5 已完成（52.48%）；名义叶量与实际轨迹分开。混合 B11 独立追加，Formal B11 尚未核验。只公开数值及源 SHA，不发布服务器原文、题面、图像、轨迹标识或权重。详见[设计与状态索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/DESIGNS.zh.md)。
 
 
 ## max2 · 本轮验收与限制（2026-11-05）

@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-11-28 · 快速混合 B11 四组补评
+
+[设计仓独立报告与数值表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe/results/4b_history_20261128/QUICK_MIXED_B11.zh.md)（固定 commit d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe）。四组每组8,296题，服务器原聚合字段、混合选择构成及0–11裁分布已归档；B5 不变，Formal B11 不混入。本次不启动或干预评测。
+
 ## 2026-11-28 · B4/B1 行为样本库
 
 [设计仓固定报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b50e8908675e1cb75caf0bea43656b2b10d58fbe/results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)（commit b50e8908675e1cb75caf0bea43656b2b10d58fbe）。旧CrossBench-100补40正例/混合对照；题型切片并集887个唯一UID，保留完整正确与错误统计、实际框覆盖及协议行为。没有新推理或修改 gold。
