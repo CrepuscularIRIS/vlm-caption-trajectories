@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-11-28 · LOOK/STOP 汇报格式整理
+
+[简化版三项 Oracle 说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4573a6258a579dc01ba3e8fde3de72dcbde85e91/results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)：删除容易出现渲染问题的公式与扩展设计讨论，保留具体的模型行为、对照和实测结果；原始数据与校验附件不变。
+
 ## 2026-11-28 · LOOK/STOP 研究主线汇报
 
 [设计仓报告与三项 Oracle 交叉复核](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/92a79b608651feabc0be8c1e17cd680e3b2a4aed/results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)（固定 commit `92a79b608651feabc0be8c1e17cd680e3b2a4aed`）。以匹配首裁 Commit/Re-examine 对照为主证据，最佳前缀及独立八抽覆盖为补充；新增四格转移、开放题分层、行为遵从及样本重叠统计。未新增推理或训练，候选主线效果尚待独立验证。

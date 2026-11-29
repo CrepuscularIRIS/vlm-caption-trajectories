@@ -1,6 +1,6 @@
 # VLM Caption Trajectories
 
-**2026-11-28 · 研究主线：When to Stop vs Continue。** [Oracle 2、6、3 证据链与条件看停决策](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/92a79b608651feabc0be8c1e17cd680e3b2a4aed/results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)。96个同首裁前缀中13题仅 Commit 对、6题仅 Re-examine 对；最优前缀和多抽覆盖佐证存在潜在选路空间。下一阶段优先验证状态条件化行为决策；不把事后 Oracle 上限当作训练收益。
+**2026-11-28 · 研究主线：When to Stop vs Continue。** [Oracle 2、6、3 的具体行为与实测结果](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4573a6258a579dc01ba3e8fde3de72dcbde85e91/results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)。96个同首裁前缀中13题仅 Commit 对、6题仅 Re-examine 对；最优前缀和多抽覆盖佐证存在潜在选路空间。下一阶段优先验证状态条件化行为决策；不把事后 Oracle 上限当作训练收益。
 
 **2026-11-28 · Oracle 1–8 全部完成：** [八项设计、配对诊断、实测结果与复现回执](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/f598f0602612995dd491d637cbe6116e69a8b851/results/4b_history_20261128/ORACLE_1_8.zh.md)。360 个不同题目、3,301 个冻结生成请求。文本去污染 +4.17pp；re_examine 相对 commit −7.29pp；Pass@1 46.67%→Pass@8 73.33%；事后任一前缀正确90/144（末端58/144）。与 B5/B11 榜单分开，不把事后 oracle 上限当实际部署成绩。
 
