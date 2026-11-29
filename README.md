@@ -1,5 +1,7 @@
 # VLM Caption Trajectories
 
+**2026-11-28 · Oracle 1–8 全部完成：** [八项设计、配对诊断、实测结果与复现回执](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/f598f0602612995dd491d637cbe6116e69a8b851/results/4b_history_20261128/ORACLE_1_8.zh.md)。360 个不同题目、3,301 个冻结生成请求。文本去污染 +4.17pp；re_examine 相对 commit −7.29pp；Pass@1 46.67%→Pass@8 73.33%；事后任一前缀正确90/144（末端58/144）。与 B5/B11 榜单分开，不把事后 oracle 上限当实际部署成绩。
+
 **2026-11-28 · Formal B11 严格全量九榜：** [十模型成绩、同 UID B5 配对、裁图与来源核验](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/063b6fc42053d4729455f24e2fdd5fc38bf03fc6/results/4b_history_20261128/FORMAL_B11.zh.md)。每模型8,296题，共82,960条真实 B11；4B 标准GRPO 53.87%、B4 v5 52.53%、CoordFull 54.28%、TreeOPO 52.60%、SFT 49.52%，Qwen8B GRPO51 56.23%。历史 B5、快速混合 B11 单独保留。
 
 **2026-11-28 · 四组 4B 快速混合 B11：** [九榜结果与混合来源/裁图分布](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe/results/4b_history_20261128/QUICK_MIXED_B11.zh.md)。标准GRPO 54.04%、B4 v5 53.33%、CoordFull 54.46%、TreeOPO 52.75%；各8,296题。CoordFull +0.42pp、平均多裁约26%；混合评测不等于 Formal B11。

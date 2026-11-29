@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-11-28 · Oracle 1–8 全部完成
+
+[设计仓完整报告及聚合数据](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/f598f0602612995dd491d637cbe6116e69a8b851/results/4b_history_20261128/ORACLE_1_8.zh.md)（固定 commit `f598f0602612995dd491d637cbe6116e69a8b851`）。360 个去重题目，3,301 个完整 oracle×UID×arm×draw 请求，四卡分片与冻结清单一致；涵盖文本去污染、行为头、采样覆盖、8B 读栈、参考窗、最优前缀、剪枝与空间锚定。只发布聚合、设计和校验回执，逐题轨迹与图片留在私有服务器。
+
 ## 2026-11-28 · Formal B11 严格全量十模型
 
 [设计仓完整报告、聚合表及来源证据](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/063b6fc42053d4729455f24e2fdd5fc38bf03fc6/results/4b_history_20261128/FORMAL_B11.zh.md)（固定 commit `063b6fc42053d4729455f24e2fdd5fc38bf03fc6`）。10个模型各8,296题；核对82,960个唯一 model×UID、110项聚合行、1,800项裁图分布以及同UID B5变化。正式结果全部使用真实 B11 推理；旧 B5 和快速混合快照不覆盖。仅索引聚合，原题、逐题轨迹、原图与机器路径不发布。
