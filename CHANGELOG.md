@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-11-28 · LOOK/STOP 研究主线汇报
+
+[设计仓报告与三项 Oracle 交叉复核](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/92a79b608651feabc0be8c1e17cd680e3b2a4aed/results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)（固定 commit `92a79b608651feabc0be8c1e17cd680e3b2a4aed`）。以匹配首裁 Commit/Re-examine 对照为主证据，最佳前缀及独立八抽覆盖为补充；新增四格转移、开放题分层、行为遵从及样本重叠统计。未新增推理或训练，候选主线效果尚待独立验证。
+
 ## 2026-11-28 · Oracle 1–8 全部完成
 
 [设计仓完整报告及聚合数据](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/f598f0602612995dd491d637cbe6116e69a8b851/results/4b_history_20261128/ORACLE_1_8.zh.md)（固定 commit `f598f0602612995dd491d637cbe6116e69a8b851`）。360 个去重题目，3,301 个完整 oracle×UID×arm×draw 请求，四卡分片与冻结清单一致；涵盖文本去污染、行为头、采样覆盖、8B 读栈、参考窗、最优前缀、剪枝与空间锚定。只发布聚合、设计和校验回执，逐题轨迹与图片留在私有服务器。
