@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-11-28 · Formal B11 严格全量十模型
+
+[设计仓完整报告、聚合表及来源证据](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/063b6fc42053d4729455f24e2fdd5fc38bf03fc6/results/4b_history_20261128/FORMAL_B11.zh.md)（固定 commit `063b6fc42053d4729455f24e2fdd5fc38bf03fc6`）。10个模型各8,296题；核对82,960个唯一 model×UID、110项聚合行、1,800项裁图分布以及同UID B5变化。正式结果全部使用真实 B11 推理；旧 B5 和快速混合快照不覆盖。仅索引聚合，原题、逐题轨迹、原图与机器路径不发布。
+
 ## 2026-11-28 · 快速混合 B11 四组补评
 
 [设计仓独立报告与数值表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe/results/4b_history_20261128/QUICK_MIXED_B11.zh.md)（固定 commit d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe）。四组每组8,296题，服务器原聚合字段、混合选择构成及0–11裁分布已归档；B5 不变，Formal B11 不混入。本次不启动或干预评测。

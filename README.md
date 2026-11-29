@@ -1,5 +1,7 @@
 # VLM Caption Trajectories
 
+**2026-11-28 · Formal B11 严格全量九榜：** [十模型成绩、同 UID B5 配对、裁图与来源核验](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/063b6fc42053d4729455f24e2fdd5fc38bf03fc6/results/4b_history_20261128/FORMAL_B11.zh.md)。每模型8,296题，共82,960条真实 B11；4B 标准GRPO 53.87%、B4 v5 52.53%、CoordFull 54.28%、TreeOPO 52.60%、SFT 49.52%，Qwen8B GRPO51 56.23%。历史 B5、快速混合 B11 单独保留。
+
 **2026-11-28 · 四组 4B 快速混合 B11：** [九榜结果与混合来源/裁图分布](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe/results/4b_history_20261128/QUICK_MIXED_B11.zh.md)。标准GRPO 54.04%、B4 v5 53.33%、CoordFull 54.46%、TreeOPO 52.75%；各8,296题。CoordFull +0.42pp、平均多裁约26%；混合评测不等于 Formal B11。
 
 **2026-11-28 · B4/B1 联合行为诊断（含答对对照）：** [CrossBench-140 与行为样本库](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b50e8908675e1cb75caf0bea43656b2b10d58fbe/results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)。保留原100道全错题，新增40个至少有一个模型答对的跨九榜对照（25混合、15全对），题型切片并集887题（314全错、364混合、209全对）。B4 实际观察覆盖、B1 用证、参照系/状态操作、属性绑定及其他辅助切片均单独统计。
@@ -9,7 +11,7 @@
 **2026-11-28 · 4B 主线全历史数值归档**：从服务器抽取 447 个日志来源（361 个有数值记录），统一整理 SFT、13K ZwZ2、标准 GRPO、B4 各版、TreeOPO、DTPO 等旧线，逐文件记录原始日志 SHA、曲线和设计标签。 [全部曲线与日志](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/REPORT.zh.md) · [各具体设计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/DESIGNS.zh.md) · [设计索引 CSV](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/design_index.csv) · [冻结视觉训练主图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/frozen_13k_training.png)。
 
 
-**主线方法与行为表（新增）：** [方法谱系、重叠和 Recover](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [B5 五模型关键词和裁图表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/B5_BEHAVIOR.zh.md)。TreeOPO 全九项 B5：52.48% / 3.657 裁；快速混合 B11 已单列；Formal B11 待核验。
+**主线方法与行为表（新增）：** [方法谱系、重叠和 Recover](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/METHODS_AND_RECOVERY.zh.md) · [B5 五模型关键词和裁图表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c0512d31215dd43af1631d864eb8f1b66089db07/results/4b_history_20261128/B5_BEHAVIOR.zh.md)。TreeOPO 全九项 B5：52.48% / 3.657 裁；快速混合 B11 已单列；[Formal B11 已完成](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/063b6fc42053d4729455f24e2fdd5fc38bf03fc6/results/4b_history_20261128/FORMAL_B11.zh.md)。
 
 Qwen3-VL-4B 学习“先写简短证据 Caption，再按需裁图”的视觉推理：SFT 教会这个行为，RL 再优化准确率与观测成本之间的权衡。
 
