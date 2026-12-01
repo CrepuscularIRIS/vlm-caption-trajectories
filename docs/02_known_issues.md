@@ -1,5 +1,9 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-12-01 · 当前4×2与信念构造的边界
+
+[完整方法说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/214be817c5f7e6268a094c9ee5e07c20778277c1/personal-derivations/BELIEF_CONDITIONED_CONTINUE_20261201.zh.md)。实际4×2有4独立根、名义8叶槽，293个异奖根；233两臂实际第二裁异奖对中清晰度赢枝较大50、输枝较大55、平128。物理采样率不作奖励，目标信念由模型隐式更新，信念接口和局部信用待独立验证。
+
 ## 2026-12-01 · 严格工具协议与物理分叉
 
 [Gate8 与本地 Table A 最终报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/82a2f6d673d98a8b91eb0fb49e1566e5934fa5c6/results/physical_route_gate8_table_a_20261201/REPORT.zh.md)。API要求0–1000整数，训练模型输出0–1浮点；严格主表不覆盖，兼容独立报告。102个原拒绝请求合法复放，29救回正确；Shadow另有10个invalid_json。Gate8 974合格/336非零中物理L/R 102/35，前6步649个非物理中373同类、276涉及M、17阈值边缘。训练结束；grid别名为历史账本污染，ledger-only修复备选见设计仓，未改原训练。
