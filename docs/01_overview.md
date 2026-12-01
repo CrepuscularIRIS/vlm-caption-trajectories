@@ -1,5 +1,14 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+## 2026-11-30 · Condition Continue / Behavior Testbeds
+
+[两个实验设计及公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/condition_continue_two_experiments_20261130/EXPERIMENTS.zh.md)。Exp1已完成51步训练及B11 8296题，Micro53.13%、Macro56.64%、4.950裁/题；标准GRPO53.87%、57.80%、4.248裁/题。Exp2 Paired Continue 独立从4K SFT起步，当前第1步warmup已完成（LR=0），第8步闸门及B11结果待测。第一批256根组、173候选、110有效异窗、21自然独胜/15辅助独胜/74平、3,805改写token。
+
+[LOO固定51步复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/condition_continue_two_experiments_20261130/LOO_AUDIT.zh.md)：普通同轮Δ中心化→LOO绝对优势量+15.00%，25,240,564/49,303,982 token幅值改变，0符号变化；3,861,329 token相对stock正负反转来自完整Δ及中心化。无LOO-only独立训练，不归因B11差值。
+
+[Behavior Testbed v1–v5 数据及冻结状态](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/behavior_testbeds_20261130/REPORT.zh.md)：150家族600臂、Hard-Zoom30家族120臂、v2/v3/v4开发数据已归档；最新v5共148候选（SEU43/Dual50/Fallback55），4K SFT固定参考完成151条件；Dual18、Fallback4通过数值资格。SEU参考及正式冻结待完成。受控开发面板与自然B11不可混算。
+
+
 ## 2026-11-30 · Shadow Commit LOO-PBRS：Formal B11
 
 [公式、运行代码与机制边界](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/METHOD.zh.md) · [51步训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/TRAINING.zh.md) · [全部4B/8B Formal B11 对照](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/FORMAL_B11.zh.md)。

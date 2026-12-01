@@ -1,5 +1,12 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-11-30 · 双实验及 Testbed 边界
+
+[完整LOO复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/condition_continue_two_experiments_20261130/LOO_AUDIT.zh.md)固定实际自然账本仅改变中心均值；有方向转变的正负优势不是LOO单独造成，尚无可归因的训练消融。实验2首步LR=0，新公式只改自然第二轮，不增量覆盖首/末轮；未完成非零LR和固定B11评价。
+
+[Testbed v5](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/behavior_testbeds_20261130/REPORT.zh.md)尚未冻结；v4中SFT参考合格4家族GLM/DS的SEU均4/4（饱和），v5部分参考资格22但非正式集。完成、严格正确、几何覆盖代理与实测语义区分；不公布原图、样例UID或逐题记录。
+
+
 ## 2026-11-30 · Shadow Commit LOO-PBRS 结果与适用边界
 
 [实际公式及 source fingerprint](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/METHOD.zh.md) · [原文训练回执](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/TRAINING.zh.md) · [独立复算 B11](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/FORMAL_B11.zh.md)。旧记录中的“Formal B11 尚未核验”是历史快照；本轮候选与历史正式 B11 均已核对真实同题完整结果。

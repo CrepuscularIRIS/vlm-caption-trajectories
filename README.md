@@ -1,5 +1,8 @@
 # VLM Caption Trajectories
 
+**2026-11-30 · Condition Continue 双实验与 Behavior Testbeds：** [综合实测状态](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/condition_continue_two_experiments_20261130/REPORT.zh.md) · [两实验公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/condition_continue_two_experiments_20261130/EXPERIMENTS.zh.md) · [LOO 全51步复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/condition_continue_two_experiments_20261130/LOO_AUDIT.zh.md) · [v1–v5 Testbed 信息](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/behavior_testbeds_20261130/REPORT.zh.md)。Exp2首次完整warmup步已完成，B11未测；v5候选148，Dual/Fallback参考条件资格18/50、4/55，正式未冻结。
+
+
 **2026-11-30 · Shadow Commit LOO-PBRS（全量 Formal B11）**：[方法、训练与结果汇总](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/REPORT.zh.md) · [完整九榜与同题配对](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/FORMAL_B11.zh.md) · [实际公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/METHOD.zh.md)。51步训练正常结束，8,296/8,296 真实 B11 UID；Shadow Commit Micro 53.13%、Macro 56.64%、4.950裁/题；标准 GRPO 53.87%、57.80%、4.248裁/题。
 
 
