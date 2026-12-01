@@ -1,5 +1,9 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-11-30 · 个人推导揭示的接口限制
+
+[个人推导完整索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c2addb5ffe39b7fee8cb64a08d01567c2dfc6927/personal-derivations/INDEX.zh.md) · [Condition Continue 门控/执行设计复盘](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c2addb5ffe39b7fee8cb64a08d01567c2dfc6927/personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。实验1在整轮传播局部差值；LOO不是单独的因果归因。VP-Hard的局部图源使用50/104→30/104，但严格几何嵌套细看56/104→58/104，不能由图源变化断言选框精度下降。实验2首批36个有胜负配对中20个两臂都是original_image，只有16个物理图源分叉；改写3,805/869,436策略token（0.44%），均非gate8或正式B11结果。仅门/图源改信用、保留执行GRPO是待验证候选；共享参数下不能保证选框性能不变。
+
 ## 2026-11-30 · 双实验及 Testbed 边界
 
 [完整LOO复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/condition_continue_two_experiments_20261130/LOO_AUDIT.zh.md)固定实际自然账本仅改变中心均值；有方向转变的正负优势不是LOO单独造成，尚无可归因的训练消融。实验2首步LR=0，新公式只改自然第二轮，不增量覆盖首/末轮；未完成非零LR和固定B11评价。

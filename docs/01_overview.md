@@ -1,5 +1,9 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+## 2026-11-30 · 个人推导与 Condition Continue 设计
+
+[个人推导完整索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c2addb5ffe39b7fee8cb64a08d01567c2dfc6927/personal-derivations/INDEX.zh.md) · [Condition Continue 门控/执行设计复盘](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c2addb5ffe39b7fee8cb64a08d01567c2dfc6927/personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。含全部31项经典对象、同前缀门控/执行分解、G07控制变量的补偿条件、G03/WLU与两项实验的接口对照、物理图源和候选改进核查表。原报告、独立审查、历史分歧均保留；没有启动新训练。
+
 ## 2026-11-30 · Condition Continue / Behavior Testbeds
 
 [两个实验设计及公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b8d1c82e3c33997daa39d3f326f903a32f7b1ac2/results/condition_continue_two_experiments_20261130/EXPERIMENTS.zh.md)。Exp1已完成51步训练及B11 8296题，Micro53.13%、Macro56.64%、4.950裁/题；标准GRPO53.87%、57.80%、4.248裁/题。Exp2 Paired Continue 独立从4K SFT起步，当前第1步warmup已完成（LR=0），第8步闸门及B11结果待测。第一批256根组、173候选、110有效异窗、21自然独胜/15辅助独胜/74平、3,805改写token。
