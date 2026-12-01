@@ -2,7 +2,7 @@
 
 ## 2026-11-30 · 个人推导与 Condition Continue 设计
 
-[个人推导统一正文：发现、定理、公式与设计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8b16eb8f534e01d24fde8f88d6151976132a9441/personal-derivations/CORE_DERIVATIONS.zh.md) · [原始资料索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8b16eb8f534e01d24fde8f88d6151976132a9441/personal-derivations/INDEX.zh.md) · [Condition Continue 门控/执行设计复盘](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8b16eb8f534e01d24fde8f88d6151976132a9441/personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。含全部31项经典对象、同前缀门控/执行分解、G07控制变量的补偿条件、G03/WLU与两项实验的接口对照、物理图源和候选改进核查表。原报告、独立审查、历史分歧均保留；没有启动新训练。
+[个人推导统一正文：发现、定理、公式与设计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/adfdbe5b38c2608ec7bf284b846846b30102037f/personal-derivations/CORE_DERIVATIONS.zh.md) · [原始资料索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/adfdbe5b38c2608ec7bf284b846846b30102037f/personal-derivations/INDEX.zh.md) · [Condition Continue 门控/执行设计复盘](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/adfdbe5b38c2608ec7bf284b846846b30102037f/personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。含全部31项经典对象、同前缀门控/执行分解、G07控制变量的补偿条件、G03/WLU与两项实验的接口对照、物理图源和候选改进核查表。原报告、独立审查、历史分歧均保留；没有启动新训练。
 
 ## 2026-11-30 · Condition Continue / Behavior Testbeds
 
