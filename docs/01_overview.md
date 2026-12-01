@@ -1,5 +1,18 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+## 2026-11-30 · Shadow Commit LOO-PBRS：Formal B11
+
+[公式、运行代码与机制边界](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/METHOD.zh.md) · [51步训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/TRAINING.zh.md) · [全部4B/8B Formal B11 对照](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/FORMAL_B11.zh.md)。
+
+| B11 条件 | 正确/8296 | Micro | Macro | 实际裁图/题 |
+|---|---:|---:|---:|---:|
+| 4K SFT | 4108 | 49.52% | 51.62% | 2.683 |
+| 标准 GRPO | 4469 | 53.87% | 57.80% | 4.248 |
+| Shadow Commit LOO-PBRS | 4408 | 53.13% | 56.64% | 4.950 |
+
+同题相对标准 GRPO：825 改对、886 改错，净−61；Micro−0.74pp、Macro−1.16pp，平均裁图+0.702。全部为同一冻结 8,296 题真实 B11，不混用 B5。训练端自然轨迹及额外探针成本另列，不称已改善观察决策。报告及图表均链接到设计库固定版本；无新增公开原图、题号或轨迹。
+
+
 **快速混合 B11 已完成四组：** [独立报告及服务器聚合统计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe/results/4b_history_20261128/QUICK_MIXED_B11.zh.md)。严格 Micro 54.04/53.33/54.46/52.75%，Macro 58.17/56.69/58.08/56.34%，平均裁图3.92/3.98/4.93/5.02；保留 B5 原数值。真实 B11 占比约30.91/28.09/43.01/45.02%，不作统一预算效果结论。
 
 **B4/B1 观察×终答对照：** [联合样本库](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b50e8908675e1cb75caf0bea43656b2b10d58fbe/results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)；140道多区诊断题与正例、887题去重主库，原始完整题型切片和8,158道单图行为切片同时保留。TreeBench 405源图SHA完整核对，官方框局部覆盖与正确/错误的四格计数逐模型报告。

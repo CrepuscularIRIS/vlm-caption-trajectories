@@ -1,5 +1,14 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-11-30 · Shadow Commit LOO-PBRS 结果与适用边界
+
+[实际公式及 source fingerprint](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/METHOD.zh.md) · [原文训练回执](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/TRAINING.zh.md) · [独立复算 B11](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a0a8f93f5c1ae7452c6bdd7da7ca90a7fbd5549a/results/shadow_commit_loo_b11_20261130/FORMAL_B11.zh.md)。旧记录中的“Formal B11 尚未核验”是历史快照；本轮候选与历史正式 B11 均已核对真实同题完整结果。
+
+- 实际执行 Full-delta LOO（Y−S），首轮 S=0 也产生 LOO 尺度变化，不等于最初设计的首轮不变；未单独消融该尺度项。
+- 训练第16步完整状态恢复，最终51步完成；Shadow 探针为 K=1 greedy 立即提交，后续随机性与观测效用未严格分离。额外 probe 输出约为自然训练输出的39.32%；不宣称等训练算力优势。
+- 固定 B11 候选无技术 error；终态含 invalid 158、round_limit 13、truncated 25，均未剔除（合计分母8296）。本轮未执行新增逐图人审，不得把配对改正/改错解释为某具体观察行为造成；未公开样例、逐题原始记录、权重；仅发布聚合。
+
+
 **混合 B11 与 Formal B11 必须分开：** [四组快速混合补评](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d4eb75e4e53c081e3cac42bf7ebb26ee6a177bbe/results/4b_history_20261128/QUICK_MIXED_B11.zh.md)已核对服务器汇总；标准 GRPO TreeBench 混合49.88%、全量严格46.67%，相差3.21pp，大于 CoordFull 混合 Micro 的0.42pp领先。逐题正式、同口径结果未核验，不用 B5 诊断结果外推。
 
 **待验证的具体行为 Gap：** [B4/B1 取证及用证对照](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b50e8908675e1cb75caf0bea43656b2b10d58fbe/results/4b_history_20261128/B4_B1_BEHAVIOR_REGISTRY.zh.md)。视角转换、条件与操作、属性绑定应优先分离观察覆盖不足和后续用证错误；不把多裁、协议词或共同0分当作因果机制。证据不足仍答作为辅助，评分/标签歧义单独审计。该诊断样本未做逐题 Formal B11/受控续写；四组总体混合 B11 已单列。
