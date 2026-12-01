@@ -1,5 +1,9 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+## 2026-12-01 · Gate8最终审计、权重回传与45家族本地评测
+
+[Gate8 与本地 Table A 最终报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/82a2f6d673d98a8b91eb0fb49e1566e5934fa5c6/results/physical_route_gate8_table_a_20261201/REPORT.zh.md) · [严格 CSV](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/82a2f6d673d98a8b91eb0fb49e1566e5934fa5c6/results/physical_route_gate8_table_a_20261201/table_A.csv) · [兼容敏感性 CSV](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/82a2f6d673d98a8b91eb0fb49e1566e5934fa5c6/results/physical_route_gate8_table_a_20261201/table_A_compat_sensitivity.csv)。3份权重28.18GB无损差分5.53GB回传，42文件SHA核验；五模型本地840严格臂及840兼容结果完整。StandardGRPO兼容CCD63.16%、CAS21.05%、Strict-CAS_geo/FRR均0；Paired8 CCD31.58%、CAS15.79%。已结束的第8步保留原公式，82家族C=1.537476（SFT1.543829），无同训练长度GRPO8。
+
 ## 2026-11-30 · 个人推导与 Condition Continue 设计
 
 [个人推导统一正文：发现、定理、公式与设计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d8caf7a6d78a96047369c88b390044ff9c609c79/personal-derivations/CORE_DERIVATIONS.zh.md) · [原始资料索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d8caf7a6d78a96047369c88b390044ff9c609c79/personal-derivations/INDEX.zh.md) · [Condition Continue 门控/执行设计复盘](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d8caf7a6d78a96047369c88b390044ff9c609c79/personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。含全部31项经典对象、同前缀门控/执行分解、G07控制变量的补偿条件、G03/WLU与两项实验的接口对照、物理图源和候选改进核查表。原报告、独立审查、历史分歧均保留；没有启动新训练。

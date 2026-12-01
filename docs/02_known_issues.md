@@ -1,5 +1,9 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-12-01 · 严格工具协议与物理分叉
+
+[Gate8 与本地 Table A 最终报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/82a2f6d673d98a8b91eb0fb49e1566e5934fa5c6/results/physical_route_gate8_table_a_20261201/REPORT.zh.md)。API要求0–1000整数，训练模型输出0–1浮点；严格主表不覆盖，兼容独立报告。102个原拒绝请求合法复放，29救回正确；Shadow另有10个invalid_json。Gate8 974合格/336非零中物理L/R 102/35，前6步649个非物理中373同类、276涉及M、17阈值边缘。训练结束；grid别名为历史账本污染，ledger-only修复备选见设计仓，未改原训练。
+
 ## 2026-11-30 · 个人推导揭示的接口限制
 
 [个人推导统一正文：发现、定理、公式与设计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d8caf7a6d78a96047369c88b390044ff9c609c79/personal-derivations/CORE_DERIVATIONS.zh.md) · [原始资料索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d8caf7a6d78a96047369c88b390044ff9c609c79/personal-derivations/INDEX.zh.md) · [Condition Continue 门控/执行设计复盘](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d8caf7a6d78a96047369c88b390044ff9c609c79/personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。实验1在整轮传播局部差值；LOO不是单独的因果归因。VP-Hard的局部图源使用50/104→30/104，但严格几何嵌套细看56/104→58/104，不能由图源变化断言选框精度下降。实验2首批36个有胜负配对中20个两臂都是original_image，只有16个物理图源分叉；改写3,805/869,436策略token（0.44%），均非gate8或正式B11结果。仅门/图源改信用、保留执行GRPO是待验证候选；共享参数下不能保证选框性能不变。
