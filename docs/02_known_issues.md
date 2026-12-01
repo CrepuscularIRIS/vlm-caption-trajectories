@@ -2,7 +2,7 @@
 
 ## 2026-11-30 · 个人推导揭示的接口限制
 
-[个人推导统一正文：发现、定理、公式与设计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7c42c276f6427ba75ad61240bc27bfa79cba8be4/personal-derivations/CORE_DERIVATIONS.zh.md) · [原始资料索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7c42c276f6427ba75ad61240bc27bfa79cba8be4/personal-derivations/INDEX.zh.md) · [Condition Continue 门控/执行设计复盘](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7c42c276f6427ba75ad61240bc27bfa79cba8be4/personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。实验1在整轮传播局部差值；LOO不是单独的因果归因。VP-Hard的局部图源使用50/104→30/104，但严格几何嵌套细看56/104→58/104，不能由图源变化断言选框精度下降。实验2首批36个有胜负配对中20个两臂都是original_image，只有16个物理图源分叉；改写3,805/869,436策略token（0.44%），均非gate8或正式B11结果。仅门/图源改信用、保留执行GRPO是待验证候选；共享参数下不能保证选框性能不变。
+[个人推导统一正文：发现、定理、公式与设计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8b16eb8f534e01d24fde8f88d6151976132a9441/personal-derivations/CORE_DERIVATIONS.zh.md) · [原始资料索引](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8b16eb8f534e01d24fde8f88d6151976132a9441/personal-derivations/INDEX.zh.md) · [Condition Continue 门控/执行设计复盘](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8b16eb8f534e01d24fde8f88d6151976132a9441/personal-derivations/CONDITION_CONTINUE_RETROSPECTIVE_20261130.zh.md)。实验1在整轮传播局部差值；LOO不是单独的因果归因。VP-Hard的局部图源使用50/104→30/104，但严格几何嵌套细看56/104→58/104，不能由图源变化断言选框精度下降。实验2首批36个有胜负配对中20个两臂都是original_image，只有16个物理图源分叉；改写3,805/869,436策略token（0.44%），均非gate8或正式B11结果。仅门/图源改信用、保留执行GRPO是待验证候选；共享参数下不能保证选框性能不变。
 
 ## 2026-11-30 · 双实验及 Testbed 边界
 
