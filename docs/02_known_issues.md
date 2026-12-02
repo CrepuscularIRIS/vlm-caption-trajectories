@@ -1,5 +1,9 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-12-02 · 条件取证能力评测边界
+
+[五组指标与完整报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/REPORT.zh.md) · [严格表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_strict.csv) · [兼容表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_compat.csv)。严格整数接口与兼容结果分开；CER是参考呈现密度代理，不等于语义证据；CSR只在两态均裁图时计算，CRS全30题分母。同题自然路线响应非随机化同状态价值比较，不能据此宣布最优路线反转。
+
 ## 2026-12-01 · 当前4×2与信念构造的边界
 
 [完整方法说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/214be817c5f7e6268a094c9ee5e07c20778277c1/personal-derivations/BELIEF_CONDITIONED_CONTINUE_20261201.zh.md)。实际4×2有4独立根、名义8叶槽，293个异奖根；233两臂实际第二裁异奖对中清晰度赢枝较大50、输枝较大55、平128。物理采样率不作奖励，目标信念由模型隐式更新，信念接口和局部信用待独立验证。

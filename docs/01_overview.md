@@ -1,5 +1,9 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+## 2026-12-02 · Conditional Continue 最终指标与七模型 Gap
+
+[五组指标与完整报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/REPORT.zh.md) · [严格表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_strict.csv) · [兼容表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_compat.csv)。固定45家族及独立30同题配对，七模型全部完成。Standard GRPO 的 CCD 63.16%，CER-blur 18.88%、CER-miss 0.42%；同题 CRS 6.67%、CSR +10.30 pp（双裁27/30），W错误事实修正2/7。仅发布聚合与纯CPU实现，未新增训练或API；原始轨迹和图像留存私有。
+
 ## 2026-12-01 · 信念驱动 Conditional Continue 构造
 
 [完整推导与独立审计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/214be817c5f7e6268a094c9ee5e07c20778277c1/personal-derivations/BELIEF_CONDITIONED_CONTINUE_20261201.zh.md)。27家族模糊/错区读出、256题树采样、源受限清晰度增量与留出宽窄规则；当前4×2使用相同首裁历史的终答兄弟差，信念摘要与Physical-LCA作为后续独立变量。

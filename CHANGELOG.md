@@ -1,5 +1,9 @@
 # 变更记录
 
+## 2026-12-02 · Conditional Continue 最终指标与七模型 Gap
+
+[五组指标与完整报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/REPORT.zh.md) · [严格表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_strict.csv) · [兼容表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_compat.csv)。固定45家族及独立30同题配对，七模型全部完成。Standard GRPO 的 CCD 63.16%，CER-blur 18.88%、CER-miss 0.42%；同题 CRS 6.67%、CSR +10.30 pp（双裁27/30），W错误事实修正2/7。仅发布聚合与纯CPU实现，未新增训练或API；原始轨迹和图像留存私有。
+
 ## 2026-11-28 · LOOK/STOP 汇报格式整理
 
 [简化版三项 Oracle 说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4573a6258a579dc01ba3e8fde3de72dcbde85e91/results/4b_history_20261128/LOOK_STOP_RESEARCH_FOCUS.zh.md)：删除容易出现渲染问题的公式与扩展设计讨论，保留具体的模型行为、对照和实测结果；原始数据与校验附件不变。
