@@ -1,6 +1,10 @@
 # 实验细节与已知问题（2026-10-26 起）
 
-## 2026-12-02 · 条件取证能力评测边界
+## 2026-12-03 · 评测口径修订
+
+**2026-12-03 · Conditional Continue 核心行为 Audit（现行口径）：** [构造、核心指标与同题模型实测](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8c6acb4c130e1bcdc55a3a3aace77d3ba31c511d/results/core_behavior_testbed_20261203/REPORT.zh.md)。冻结 O3Bench 原子事实 12 家族 C/B/M/T 四态、B5、每态 n=8；以终答 pass@1/8、首轮继续请求、合法完成、零预算请求和成本计分。参考框仅构造状态。12-02 几何代理已归档，不再作为能力指标；历史原始记录不删除。API 与原生 Caption 分开协议解释。 12家族不足以得出细粒度能力因果结论；续看增益 K6 暂 NA，参考框覆盖不是充分证据。
+
+## 2026-12-02 · 条件取证能力评测边界（历史归档）
 
 [五组指标与完整报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/REPORT.zh.md) · [严格表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_strict.csv) · [兼容表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_compat.csv)。严格整数接口与兼容结果分开；CER是参考呈现密度代理，不等于语义证据；CSR只在两态均裁图时计算，CRS全30题分母。同题自然路线响应非随机化同状态价值比较，不能据此宣布最优路线反转。
 

@@ -1,6 +1,6 @@
 # VLM Caption Trajectories
 
-**2026-12-02 · Conditional Continue 最终指标与七模型 Gap：** [五组指标与完整报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/REPORT.zh.md) · [严格表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_strict.csv) · [兼容表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/a04450828ff870f1ea1e757125b0fbbeb66e00de/results/conditional_continue_metrics_20261202/table_gap_compat.csv)。固定45家族及独立30同题配对，七模型全部完成。Standard GRPO 的 CCD 63.16%，CER-blur 18.88%、CER-miss 0.42%；同题 CRS 6.67%、CSR +10.30 pp（双裁27/30），W错误事实修正2/7。仅发布聚合与纯CPU实现，未新增训练或API；原始轨迹和图像留存私有。
+**2026-12-03 · Conditional Continue 核心行为 Audit（现行口径）：** [构造、核心指标与同题模型实测](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8c6acb4c130e1bcdc55a3a3aace77d3ba31c511d/results/core_behavior_testbed_20261203/REPORT.zh.md)。冻结 O3Bench 原子事实 12 家族 C/B/M/T 四态、B5、每态 n=8；以终答 pass@1/8、首轮继续请求、合法完成、零预算请求和成本计分。参考框仅构造状态。12-02 几何代理已归档，不再作为能力指标；历史原始记录不删除。API 与原生 Caption 分开协议解释。
 
 **2026-12-01 · POMDP 信念更新构造：** [方法推导、4×2真实训练接口及最新27/256题审计](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/214be817c5f7e6268a094c9ee5e07c20778277c1/personal-derivations/BELIEF_CONDITIONED_CONTINUE_20261201.zh.md)。物理清晰度场、目标信念、条件价值、局部信用及Physical-LCA分开；当前4×2只用了同首裁后缀信用。
 
