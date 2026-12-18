@@ -1,6 +1,6 @@
 # VLM Caption Trajectories
 
-**2026-12-18 · Signed Gold 逐刀信用**　[同题评测总览](docs/01_overview.md) · [计量边界](docs/02_known_issues.md) · [导师汇报与训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4d6db98c9519735f1ef14dd6bb260622ee4dca6e/results/signed_gold_20261218/REPORT.zh.md) · [优势公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4d6db98c9519735f1ef14dd6bb260622ee4dca6e/results/signed_gold_20261218/METHOD.zh.md)
+**2026-12-18 · Signed Gold 逐刀信用**　[同题评测总览](docs/01_overview.md) · [计量边界](docs/02_known_issues.md) · [导师汇报与训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e525f6e7770f2cec10e2e51e444cd364c46a1960/results/signed_gold_20261218/REPORT.zh.md) · [优势公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e525f6e7770f2cec10e2e51e444cd364c46a1960/results/signed_gold_20261218/METHOD.zh.md)
 
 固定千题 B11 的两组对照分别比较第 8 步的保号与有符号版本、第 16 步的 B0 与有符号版本。第 16 步净多答对 25 题、净少裁 100 刀，区间仍跨零。
 
