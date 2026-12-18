@@ -2,13 +2,13 @@
 
 ## 2026-12-18 · 逐刀 Gold 能否改变探索行为
 
-[完整汇报](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/REPORT.zh.md) · [匿名逐题计数](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/data/panel.csv) · [分榜转对与转错](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/data/by_source.csv) · [训练及熵曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/figures/training.png) · [复算说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/REPRODUCE.zh.md)
+[完整汇报](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4d6db98c9519735f1ef14dd6bb260622ee4dca6e/results/signed_gold_20261218/REPORT.zh.md) · [匿名逐题计数](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4d6db98c9519735f1ef14dd6bb260622ee4dca6e/results/signed_gold_20261218/data/panel.csv) · [分榜转对与转错](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4d6db98c9519735f1ef14dd6bb260622ee4dca6e/results/signed_gold_20261218/data/by_source.csv) · [训练及熵曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4d6db98c9519735f1ef14dd6bb260622ee4dca6e/results/signed_gold_20261218/figures/training.png) · [复算说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4d6db98c9519735f1ef14dd6bb260622ee4dca6e/results/signed_gold_20261218/REPRODUCE.zh.md)
 
 同一批 1,000 题，每题每检查点采样一次，最多 11 刀。Macro 按九榜等权，平均裁图按题计算。第 8 步 SG 相对保号 FW 每题少裁 0.781 刀，正确数多 6 题，Macro 低 1.39 个百分点。第 16 步 SG 相对 B0 转对 133 题、转错 108 题，Macro 高 2.73 个百分点，均裁从 2.596 到 2.496。第 16 步两项差值的 95% 区间都跨零。
 
-![四个检查点的千题准确率、探索长度与生成量](https://raw.githubusercontent.com/CrepuscularIRIS/vlm-rl-signal-design/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/figures/evaluation.png)
+![四个检查点的千题准确率、探索长度与生成量](https://raw.githubusercontent.com/CrepuscularIRIS/vlm-rl-signal-design/4d6db98c9519735f1ef14dd6bb260622ee4dca6e/results/signed_gold_20261218/figures/evaluation.png)
 
-一刀收尾增加，长路径仍在。相对 B0@16，SG@16 一刀轨迹从 250 增至 358，至少六刀从 80 到 81。匿名样例 P0806 与 P0188 都从六刀变成一刀，前者保持答对，后者由对转错。[结果分层与裁图成本](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/data/cost.csv) · [解释限制](02_known_issues.md)
+一刀收尾增加，长路径仍在。相对 B0@16，SG@16 一刀轨迹从 250 增至 358，至少六刀从 80 到 81。匿名样例 P0806 与 P0188 都从六刀变成一刀，前者保持答对，后者由对转错。[结果分层与裁图成本](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/4d6db98c9519735f1ef14dd6bb260622ee4dca6e/results/signed_gold_20261218/data/cost.csv) · [解释限制](02_known_issues.md)
 
 ## 2026-12-03 · 核心行为 Audit（现行）
 
