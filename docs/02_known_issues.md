@@ -1,5 +1,12 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-12-18 · Signed Gold 比较边界
+
+- [公式与写入范围](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/METHOD.zh.md) 区分整轨终局项和逐刀过程项。FW 与 SG 同时改变符号限制、强度、标准化和适用轨迹。前者在本轨内中心化，后者按同题有效刀标准化。两版均无显式名次变换。SG 仍用历史峰值和双刀分享，未单独训练二阶差分项。
+- FW 训练到第 10 步，固定千题只回评第 8 步。缺少同面板 FW@16 与 B0@8。训练为 G8/B5，千题评测为单次 B11。训练中采样 token 的 NLL 与裁图数分布熵均无法直接测量停续决策的条件熵。
+- [固定首裁的 152 个恢复家族](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/data/k8.csv) 每个历史自然采样 8 次。SG@16 相对 B0@16 的五榜等权 Pass@8 差值区间为 −5.00 至 +6.25 个百分点，下界未达到预设的 −3。尚无法确认恢复覆盖非劣，也未证实退化。
+- 案例只核对轨迹记录和严格终答，未独立逐图核验定位。公开包仅含脱敏计数、汇总与复算代码。[原始结果范围与复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/516e6bfab80b56eb9a2ca1f01bf689fe5d75a7b1/results/signed_gold_20261218/REPRODUCE.zh.md) · [返回总览](01_overview.md)
+
 ## 2026-12-03 · 评测口径修订
 
 **2026-12-03 · Conditional Continue 核心行为 Audit（现行口径）：** [构造、核心指标与同题模型实测](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1064542c24feeb8fc1a15b40bfb44f5c5a4c93ca/results/core_behavior_testbed_20261203/REPORT.zh.md)。冻结 O3Bench 原子事实 12 家族 C/B/M/T 四态、B5、每态 n=8；以终答 pass@1/8、首轮继续请求、合法完成、零预算请求和成本计分。参考框仅构造状态。12-02 几何代理已归档，不再作为能力指标；历史原始记录不删除。API 与原生 Caption 分开协议解释。[九模型追加实测](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1064542c24feeb8fc1a15b40bfb44f5c5a4c93ca/results/core_behavior_testbed_20261203/EXTRA_MODELS.zh.md)，终答与完成率独立。 12家族不足以得出细粒度能力因果结论；续看增益 K6 暂 NA，参考框覆盖不是充分证据。
