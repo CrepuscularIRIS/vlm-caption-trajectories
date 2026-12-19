@@ -1,5 +1,13 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+## 2026-12-19 · SG51 九榜配对结果
+
+同一批 8,296 题，B51 → SG51 的九榜 Macro 从 58.19% 到 56.82%，Micro 从 54.32% 到 53.85%，均裁从 3.100 到 2.268。严格正确数为 4,506 和 4,467，满 11 刀的题数为 34 和 59。
+
+两臂从同一 Qwen3-VL-4B SFT 起点训练 51 步。B51 是 GRPO 加全对组整轨 B0。SG51 再把当批策略逐刀 Gold 差分经双刀分享、同题标准化后写给 Caption 正文与 BBox 数值，所有组别均可获得局部信用。训练最多 5 刀，评测最多 11 刀。
+
+[公式与逐题分解](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ca626fff66c5541248c952f91822e9129b7adbcc/results/signed_gold_51_20261219/REPORT.zh.md) · [九榜对比](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ca626fff66c5541248c952f91822e9129b7adbcc/results/signed_gold_51_20261219/figures/evaluation.png) · [复算说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ca626fff66c5541248c952f91822e9129b7adbcc/results/signed_gold_51_20261219/REPRODUCE.zh.md) · [解释限制](02_known_issues.md)
+
 ## 2026-12-18 · 逐刀 Gold 能否改变探索行为
 
 [完整汇报](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e525f6e7770f2cec10e2e51e444cd364c46a1960/results/signed_gold_20261218/REPORT.zh.md) · [匿名逐题计数](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e525f6e7770f2cec10e2e51e444cd364c46a1960/results/signed_gold_20261218/data/panel.csv) · [分榜转对与转错](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e525f6e7770f2cec10e2e51e444cd364c46a1960/results/signed_gold_20261218/data/by_source.csv) · [训练及熵曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e525f6e7770f2cec10e2e51e444cd364c46a1960/results/signed_gold_20261218/figures/training.png) · [复算说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e525f6e7770f2cec10e2e51e444cd364c46a1960/results/signed_gold_20261218/REPRODUCE.zh.md)

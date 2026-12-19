@@ -1,5 +1,11 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-12-19 · SG51 与 B0 的交互仍待检验
+
+第 2–51 步中，B0 与逐刀信用同时非零的 28,363 刀里有 10,675 刀异号，633 刀的合成方向跟随 B0。全对组 1,783 道可比题中，1,442 道的短路径每刀平均 Gold 信用更高。两种统计分别描述局部抵消和共同偏向短路径，都不能代替去掉 B0 的训练对照。
+
+单次训练、重复使用的九榜，每题一次解码。第 16 步固定历史 Pass@8 未通过非劣门槛，第 51 步没有重测。仅按既有流水线的严格结果与回图计数汇总，未作逐图视觉归因。[训练与评测详情](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ca626fff66c5541248c952f91822e9129b7adbcc/results/signed_gold_51_20261219/REPORT.zh.md) · [计量口径](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ca626fff66c5541248c952f91822e9129b7adbcc/results/signed_gold_51_20261219/REPRODUCE.zh.md)
+
 ## 2026-12-18 · Signed Gold 比较边界
 
 - [公式与写入范围](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e525f6e7770f2cec10e2e51e444cd364c46a1960/results/signed_gold_20261218/METHOD.zh.md) 区分整轨终局项和逐刀过程项。FW 与 SG 同时改变符号限制、强度、标准化和适用轨迹。前者在本轨内中心化，后者按同题有效刀标准化。两版均无显式名次变换。SG 仍用历史峰值和双刀分享，未单独训练二阶差分项。
