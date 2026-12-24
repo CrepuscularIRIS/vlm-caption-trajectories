@@ -2,7 +2,7 @@
 
 ## 2026-12-24 · Immediate 与 Delay 第 51 步
 
-[实验日志与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md) · [逐榜](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/benchmarks.png) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/training.png) · [熵](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/entropy.png) · [本地指标](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md#local)
+[实验日志与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/REPORT.zh.md) · [逐榜](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/benchmarks.png) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/training.png) · [熵](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/entropy.png) · [本地指标](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/REPORT.zh.md#local)
 
 B11 九榜 8,296 题。Immediate → Delay 的 Macro 从 57.44% 到 57.15%，均裁从 3.846 到 3.251，三榜升、一榜平、五榜降。
 

@@ -2,7 +2,7 @@
 
 ## 2026-12-24 · 同步 51 步评测日志
 
-[实验日志与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md) · [逐榜](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/benchmarks.png) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/training.png) · [熵](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/entropy.png) · [本地指标](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md#local)
+[实验日志与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/REPORT.zh.md) · [逐榜](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/benchmarks.png) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/training.png) · [熵](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/entropy.png) · [本地指标](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/REPORT.zh.md#local)
 
 补入两臂 B11 配对结果、训练曲线、熵、逐刀公式和本地首图诊断的固定版本入口。快照与评分器保持原样。
 
