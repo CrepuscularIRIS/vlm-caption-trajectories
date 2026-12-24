@@ -1,5 +1,11 @@
 # VLM Caption Trajectories
 
+## 2026-12-24 · 第 51 步正式 B5 评测
+
+[构造与九榜跑分](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c770bbe6ccd937c46fbf55cd9ab1561e7d921bff/results/formal_b5_51_20261224/REPORT.zh.md) · [四组训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c770bbe6ccd937c46fbf55cd9ab1561e7d921bff/results/formal_b5_51_20261224/training.png) · [逐榜数据](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c770bbe6ccd937c46fbf55cd9ab1561e7d921bff/results/formal_b5_51_20261224/scores.csv)
+
+已完成九榜的三组中，B51 的 Macro 为 58.04%，Immediate 为 57.44%，Delay 为 57.49%。A51 只列已完成的榜。
+
 ## 2026-12-24 · Immediate 与 Delay 第 51 步
 
 [实验日志与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/REPORT.zh.md) · [逐榜](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/benchmarks.png) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/training.png) · [熵](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/entropy.png) · [本地指标](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/REPORT.zh.md#local)
