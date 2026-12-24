@@ -1,5 +1,11 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+## 2026-12-24 · 固定信用在相邻两次请求间的分配
+
+[实验日志与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md) · [逐榜](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/benchmarks.png) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/training.png) · [熵](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/entropy.png) · [本地指标](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md#local)
+
+B0 保留。只在混合组成功轨迹首个前平后升的请求对分配一个单位的过程信用。Immediate 全给后刀，Delay 给前刀 25%、后刀 75%。两臂在九榜分别答对 4,493 和 4,478 题，Macro 57.44% 和 57.15%，均低于历史 B51 的 58.19%。本次只同步评测日志索引，未新增原图、轨迹或训练样本。
+
 ## 2026-12-19 · SG51 九榜配对结果
 
 同一批 8,296 题，B51 → SG51 的九榜 Macro 从 58.19% 到 56.82%，Micro 从 54.32% 到 53.85%，均裁从 3.100 到 2.268。严格正确数为 4,506 和 4,467，满 11 刀的题数为 34 和 59。

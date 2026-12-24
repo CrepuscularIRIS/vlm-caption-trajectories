@@ -1,5 +1,11 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-12-24 · 回拨信用后，零裁题数明显变化
+
+[实验日志与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md) · [逐榜](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/benchmarks.png) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/training.png) · [熵](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/entropy.png) · [本地指标](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md#local)
+
+Delay 对 Immediate 的 Macro 差 −0.30 pp，配对 95% 区间 [−1.86, +1.22]。零裁题从 30 增至 706，其中以 answer 结束的从 16 增至 680。裁数是训练后行为，按它分组不能归因。152 个开发图族的首图替换实验只测 A51 和 B51，不能说明 Delay 的定位能力。
+
 ## 2026-12-19 · SG51 与 B0 的交互仍待检验
 
 第 2–51 步中，B0 与逐刀信用同时非零的 28,363 刀里有 10,675 刀异号，633 刀的合成方向跟随 B0。全对组 1,783 道可比题中，1,442 道的短路径每刀平均 Gold 信用更高。两种统计分别描述局部抵消和共同偏向短路径，都不能代替去掉 B0 的训练对照。

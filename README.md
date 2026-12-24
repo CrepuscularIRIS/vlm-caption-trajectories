@@ -1,5 +1,11 @@
 # VLM Caption Trajectories
 
+## 2026-12-24 · Immediate 与 Delay 第 51 步
+
+[实验日志与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md) · [逐榜](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/benchmarks.png) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/training.png) · [熵](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/figures/entropy.png) · [本地指标](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1e54d7a261701478dbfd4c5609c73cd6cd299f13/results/pair_credit_51_20261224/REPORT.zh.md#local)
+
+B11 九榜 8,296 题。Immediate → Delay 的 Macro 从 57.44% 到 57.15%，均裁从 3.846 到 3.251，三榜升、一榜平、五榜降。
+
 **2026-12-19 · SG51**　[结果概览](docs/01_overview.md) · [已知限制](docs/02_known_issues.md) · [导师汇报与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ca626fff66c5541248c952f91822e9129b7adbcc/results/signed_gold_51_20261219/REPORT.zh.md) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ca626fff66c5541248c952f91822e9129b7adbcc/results/signed_gold_51_20261219/figures/training.png)
 
 同一批 8,296 题，B51 → SG51 的九榜 Macro 从 58.19% 到 56.82%，Micro 从 54.32% 到 53.85%，均裁从 3.100 到 2.268。
