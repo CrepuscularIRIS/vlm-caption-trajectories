@@ -1,10 +1,10 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
-**[2026-12-25 · B5 历史可见性四组对照｜GLM-5.4 与两份 8B SFT](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/6196125b8c6579ae0d9792abc5ae7fa47d29fc41/results/b5_api_sft_history_20261225/REPORT.zh.md)**
+**[2026-12-25 · B5 四组同题对照｜Qwen 与 InternVL 4B、8B SFT ＋ GLM-5.4](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/24420f9aa639e80fb9aa85992b76b9d1fdaddfff/results/b5_api_sft_history_20261225/REPORT.zh.md)**
 
-比较 Full、Full 遮旧框、Latest、Latest 遮旧框。固定前两刀的 128 题上，保留图片并遮旧框后，Qwen 8B 和 InternVL 8B 分别净增 2 题和 4 题。GLM 在共用 16 题上净增 2 题，两题均未再裁。单独附 Qwen 8B SFT 自由起步的九榜 Full 记录，其他条件没有全量成绩。
+五个模型在同一批 128 题上完成 Full、Full 遮旧框、Latest、Latest 遮旧框，共 2,560 条后缀。原 16 题与补测 112 题分别列示。另附 Qwen 4B 和 8B 从原图开始的九榜 Full 记录，各 8,296 题。
 
-[小样本逐题四组对照](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/6196125b8c6579ae0d9792abc5ae7fa47d29fc41/results/b5_api_sft_history_20261225/by_question.csv) · [8,296 题 Full 记录](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/6196125b8c6579ae0d9792abc5ae7fa47d29fc41/results/b5_api_sft_history_20261225/qwen8b_full.csv) · [复算说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/6196125b8c6579ae0d9792abc5ae7fa47d29fc41/results/b5_api_sft_history_20261225/DATA.md)
+[四组逐题表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/24420f9aa639e80fb9aa85992b76b9d1fdaddfff/results/b5_api_sft_history_20261225/by_question.csv) · [分榜得分和裁数](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/24420f9aa639e80fb9aa85992b76b9d1fdaddfff/results/b5_api_sft_history_20261225/scores.csv) · [4B Full 全量](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/24420f9aa639e80fb9aa85992b76b9d1fdaddfff/results/b5_api_sft_history_20261225/qwen4b_full.csv) · [8B Full 全量](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/24420f9aa639e80fb9aa85992b76b9d1fdaddfff/results/b5_api_sft_history_20261225/qwen8b_full.csv) · [复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/24420f9aa639e80fb9aa85992b76b9d1fdaddfff/results/b5_api_sft_history_20261225/DATA.md)
 
 ## 2026-12-25 · B5 九榜｜Full 与 Latest
 
