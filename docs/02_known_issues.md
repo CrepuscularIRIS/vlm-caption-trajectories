@@ -1,5 +1,11 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-12-25 · Positive Delay 正式 B5 九榜
+
+首刀共同未覆盖的 649 题中，A51 到 Positive Delay 后续覆盖从 115 到 121，覆盖且答对从 60 到 52。两边的首刀并不相同，不能当作相同历史的恢复因果效应。单次 B5 没有隔离回拨系数，也不能代替 B11。
+
+[五组得分与正反例](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c644c46391919e042d8199728b71769af0196c3d/results/positive_delay_b5_20261225/REPORT.zh.md) · [配对差值](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c644c46391919e042d8199728b71769af0196c3d/results/positive_delay_b5_20261225/contrasts.csv) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c644c46391919e042d8199728b71769af0196c3d/results/positive_delay_b5_20261225/training.png) · [逐题数据与复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c644c46391919e042d8199728b71769af0196c3d/results/positive_delay_b5_20261225/REPORT.zh.md#verify)
+
 ## 2026-12-24 · 回拨信用后，零裁题数明显变化
 
 [实验日志与公式](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/REPORT.zh.md) · [逐榜](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/benchmarks.png) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/training.png) · [熵](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/figures/entropy.png) · [本地指标](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/d67830ccb7fb340daf4e4fee8872535495fe6a2d/results/pair_credit_51_20261224/REPORT.zh.md#local)

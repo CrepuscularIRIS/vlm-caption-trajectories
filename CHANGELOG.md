@@ -1,10 +1,16 @@
 # 变更记录
 
+## 2026-12-25 · Positive Delay 正式 B5 九榜
+
+Positive Delay 答对 4,383 / 8,296 题，Micro 52.83%，Macro 55.86%，均裁 3.417。对 A51 少答对 30 题，未观察到稳定的恢复收益。
+
+[五组得分与正反例](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c644c46391919e042d8199728b71769af0196c3d/results/positive_delay_b5_20261225/REPORT.zh.md) · [配对差值](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c644c46391919e042d8199728b71769af0196c3d/results/positive_delay_b5_20261225/contrasts.csv) · [训练曲线](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c644c46391919e042d8199728b71769af0196c3d/results/positive_delay_b5_20261225/training.png) · [逐题数据与复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/c644c46391919e042d8199728b71769af0196c3d/results/positive_delay_b5_20261225/REPORT.zh.md#verify)
+
 ## 2026-12-24 · Positive Evidence Gain 延迟信用
 
 [构造、算例与对照说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8cff7a310284e7c64a958c2dc73e071ad4a453ec/design/positive_delay_20261224/README.md) · [优势写入代码](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8cff7a310284e7c64a958c2dc73e071ad4a453ec/design/positive_delay_20261224/path_credit.py) · [离线 AUROC](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/8cff7a310284e7c64a958c2dc73e071ad4a453ec/design/positive_delay_20261224/comparison_auc.csv)
 
-本次关闭原始全对组的 B0 效率项。从第二刀起，每次正 Gold 增益的 25% 分给前刀。已从 SFT 启动单臂训练，目标 51 步。下方固定信用实验的分数仅供历史对照。
+本次关闭原始全对组的 B0 效率项。从第二刀起，每次正 Gold 增益的 25% 分给前刀。已从 SFT 完成 51 步单臂训练。下方固定信用实验的分数仅供历史对照。
 
 ## 2026-12-24 · 第 51 步正式 B5 评测
 
