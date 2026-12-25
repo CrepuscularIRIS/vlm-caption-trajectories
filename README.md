@@ -4,7 +4,17 @@
 
 五个 Step 51 检查点各测 8,296 题。Latest 保留题图和最新一张裁图，累计输入 token 减少 12.59%，但五组均裁都增加，Macro 变化的 95% 区间均跨零。建议主评测保留 Full。
 
-[对照报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/REPORT.zh.md) · [分榜热图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/change.png) · [45 组成绩](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/bench.csv) · [逐题数据与复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/REPORT.zh.md#verify)
+**Full → Latest**。Macro 按九榜等权，Micro 和均裁按题等权。均裁含零裁题，满五裁指用完 5 次裁图的题数。
+
+|模型|Macro %|Micro %|均裁（次/题）|满五裁（题）|
+|---|---:|---:|---:|---:|
+|A51|55.91 → 55.60|53.19 → 53.19|3.721 → 3.752|3,023 → 3,290|
+|B51|58.04 → 57.43|54.27 → 53.45|2.726 → 2.793|718 → 840|
+|I51 · Immediate|57.44 → 57.07|53.83 → 53.03|3.137 → 3.194|1,755 → 1,979|
+|D51 · Delay|57.49 → 56.67|53.91 → 53.77|2.584 → 2.628|753 → 897|
+|PD51 · Positive Delay|55.86 → 56.18|52.83 → 52.52|3.417 → 3.533|2,484 → 2,997|
+
+[对照报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/REPORT.zh.md) · [分榜热图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/change.png) · [跑分与裁图次数](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/scores_crops.csv) · [45 组成绩](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/bench.csv) · [逐题数据与复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/REPORT.zh.md#verify)
 
 ## 2026-12-25 · Positive Delay 正式 B5 九榜
 

@@ -4,7 +4,7 @@
 
 Latest 仅更改评测时可见的回图。已隐藏的裁图仍可通过文字和坐标间接使用。两边前两刀一致且继续执行第三刀的 7,480 对中，第三刀落在第一刀独有区域的面积份额提高 3.11 个百分点。该回看变化不能单独证明重复探索或训练效果。
 
-[对照报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/REPORT.zh.md) · [分榜热图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/change.png) · [45 组成绩](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/bench.csv) · [逐题数据与复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/REPORT.zh.md#verify)
+[对照报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/REPORT.zh.md) · [分榜热图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/change.png) · [跑分与裁图次数](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/scores_crops.csv) · [45 组成绩](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/bench.csv) · [逐题数据与复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e3a845efeeef6e6ee62d132ff0801955d4b86196/results/latest_full_b5_20261225/REPORT.zh.md#verify)
 
 ## 2026-12-25 · Positive Delay 正式 B5 九榜
 
