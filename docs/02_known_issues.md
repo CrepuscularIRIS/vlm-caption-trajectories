@@ -1,5 +1,11 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+**[2026-12-25 · B5 历史可见性四组对照｜GLM-5.4 与两份 8B SFT](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/6196125b8c6579ae0d9792abc5ae7fa47d29fc41/results/b5_api_sft_history_20261225/REPORT.zh.md)**
+
+比较 Full、Full 遮旧框、Latest、Latest 遮旧框。固定前两刀的 128 题上，保留图片并遮旧框后，Qwen 8B 和 InternVL 8B 分别净增 2 题和 4 题。GLM 在共用 16 题上净增 2 题，两题均未再裁。单独附 Qwen 8B SFT 自由起步的九榜 Full 记录，其他条件没有全量成绩。
+
+[小样本逐题四组对照](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/6196125b8c6579ae0d9792abc5ae7fa47d29fc41/results/b5_api_sft_history_20261225/by_question.csv) · [8,296 题 Full 记录](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/6196125b8c6579ae0d9792abc5ae7fa47d29fc41/results/b5_api_sft_history_20261225/qwen8b_full.csv) · [复算说明](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/6196125b8c6579ae0d9792abc5ae7fa47d29fc41/results/b5_api_sft_history_20261225/DATA.md)
+
 ## 2026-12-25 · B5 九榜｜Full 与 Latest
 
 Latest 仅更改评测时可见的回图。已隐藏的裁图仍可通过文字和坐标间接使用。两边前两刀一致且继续执行第三刀的 7,480 对中，第三刀落在第一刀独有区域的面积份额提高 3.11 个百分点。该回看变化不能单独证明重复探索或训练效果。
