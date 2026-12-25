@@ -1,5 +1,11 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+## 2026-12-25 · B5 九榜｜Full 与 Latest
+
+Latest 仅更改评测时可见的回图。已隐藏的裁图仍可通过文字和坐标间接使用。两边前两刀一致且继续执行第三刀的 7,480 对中，第三刀落在第一刀独有区域的面积份额提高 3.11 个百分点。该回看变化不能单独证明重复探索或训练效果。
+
+[对照报告](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/REPORT.zh.md) · [分榜热图](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/change.png) · [45 组成绩](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/bench.csv) · [逐题数据与复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/b69938e2610f9b87aa91981065e81bd6359ac69c/results/latest_full_b5_20261225/REPORT.zh.md#verify)
+
 ## 2026-12-25 · Positive Delay 正式 B5 九榜
 
 首刀共同未覆盖的 649 题中，A51 到 Positive Delay 后续覆盖从 115 到 121，覆盖且答对从 60 到 52。两边的首刀并不相同，不能当作相同历史的恢复因果效应。单次 B5 没有隔离回拨系数，也不能代替 B11。
