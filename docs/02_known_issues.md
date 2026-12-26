@@ -1,10 +1,10 @@
 # 实验细节与已知问题（2026-10-26 起）
 
-**[2026-12-25 · B5 新九榜｜五个 RL 检查点 × 旧回图与旧框四种条件](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e6defd9f00e3c76f6207d196c9c589a4f5f626ba/results/b5_history_rl_full9_20261225/REPORT.zh.md)**
+**[2026-12-25 · B5 新九榜｜180 组逐榜成绩与裁图次数](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/57326fad0a553c91ea9c819513b51150ba7134ab/results/b5_history_rl_full9_20261225/REPORT.zh.md)**
 
 BLINK 的多图题中有 19,035 / 22,160 条记录请求从不可裁剪的参考图取景。报告保留全部九榜原分，另列去掉 BLINK 后的八榜结果。四种条件从题图各自生成，干预前的两轮不保证相同。
 
-[得分与裁数](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e6defd9f00e3c76f6207d196c9c589a4f5f626ba/results/b5_history_rl_full9_20261225/summary.csv) · [分榜成绩](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e6defd9f00e3c76f6207d196c9c589a4f5f626ba/results/b5_history_rl_full9_20261225/benchmarks.csv) · [配对差值](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e6defd9f00e3c76f6207d196c9c589a4f5f626ba/results/b5_history_rl_full9_20261225/pairs.csv) · [敏感性分析](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e6defd9f00e3c76f6207d196c9c589a4f5f626ba/results/b5_history_rl_full9_20261225/sensitivity.csv) · [复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/e6defd9f00e3c76f6207d196c9c589a4f5f626ba/results/b5_history_rl_full9_20261225/DATA.md)
+[得分与裁数](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/57326fad0a553c91ea9c819513b51150ba7134ab/results/b5_history_rl_full9_20261225/summary.csv) · [分榜成绩](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/57326fad0a553c91ea9c819513b51150ba7134ab/results/b5_history_rl_full9_20261225/benchmarks.csv) · [配对差值](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/57326fad0a553c91ea9c819513b51150ba7134ab/results/b5_history_rl_full9_20261225/pairs.csv) · [敏感性分析](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/57326fad0a553c91ea9c819513b51150ba7134ab/results/b5_history_rl_full9_20261225/sensitivity.csv) · [复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/57326fad0a553c91ea9c819513b51150ba7134ab/results/b5_history_rl_full9_20261225/DATA.md)
 
 **[2026-12-25 · B5 四组同题对照｜Qwen 与 InternVL 4B、8B SFT ＋ GLM-5.4](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/24420f9aa639e80fb9aa85992b76b9d1fdaddfff/results/b5_api_sft_history_20261225/REPORT.zh.md)**
 
