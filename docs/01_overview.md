@@ -1,5 +1,13 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+**[2026-12-25 · 视觉信用分配实验与 AUROC 总表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/3e51d6c8e44956c79e300e1d1eca7fcee7022c28/results/credit_auroc_20261225/README.md)**
+
+432 题，SFT 自主生成 3,456 条路径。同题同裁数的首刀分数加入后刀信息后从 0.519 升至 0.595，单独用第二刀正增益为 0.617。
+
+![首刀信用与同题时序](https://raw.githubusercontent.com/CrepuscularIRIS/vlm-rl-signal-design/3e51d6c8e44956c79e300e1d1eca7fcee7022c28/results/credit_auroc_20261225/method/sft_latest_auc_20261225/timing.png)
+
+[实验目录](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/3e51d6c8e44956c79e300e1d1eca7fcee7022c28/results/credit_auroc_20261225/CATALOG.md) · [低清与 BBox 手算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/3e51d6c8e44956c79e300e1d1eca7fcee7022c28/results/credit_auroc_20261225/LOGP.zh.md) · [九榜 SFT](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/3e51d6c8e44956c79e300e1d1eca7fcee7022c28/results/credit_auroc_20261225/method/sft_latest_auc_20261225/REPORT.zh.md) · [历史协议对照](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/3e51d6c8e44956c79e300e1d1eca7fcee7022c28/results/credit_auroc_20261225/method/latest_auc_20261225/REPORT.zh.md) · [原始文档包](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/3e51d6c8e44956c79e300e1d1eca7fcee7022c28/results/credit_auroc_20261225/DOCUMENTS.zip) · [复核](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/3e51d6c8e44956c79e300e1d1eca7fcee7022c28/results/credit_auroc_20261225/verify.py)
+
 **[2026-12-25 · B5 新九榜｜180 组正确率与裁图次数图解](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/472dc9a53d414a9f225345a1942f0792dde750bc/results/b5_history_rl_full9_20261225/REPORT.zh.md)**
 
 五个 Step 51 检查点，各四种条件、8,548 题。B51 Full 遮旧框的 Macro 最高（62.24%），Delay Latest 遮旧框的 Micro 最高（63.32%）。Delay 在四种条件下均裁最少。新九榜含 BLINK、MMStar、ChartQA，与旧版 8,296 题分开报告。
