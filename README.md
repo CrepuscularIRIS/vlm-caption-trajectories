@@ -1,5 +1,9 @@
 # VLM Caption Trajectories
 
+**[8B 每刀证据与三刀时间回波 · 完整方案](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1189a6b65169efede70111aeee5c56205b7a4024/results/evidence_trace8b_20261231_v1/PLAN.zh.md)** · [训练代码与复核](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1189a6b65169efede70111aeee5c56205b7a4024/results/evidence_trace8b_20261231_v1/README.md) · [剂量回放](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1189a6b65169efede70111aeee5c56205b7a4024/results/evidence_trace8b_20261231_v1/README.zh.md)
+
+8B SFT620 单臂，B0 关闭，双 Mask 开启，计划 51 步。使用真实请求和概率尺度，保留自然 rollout。此处发布训练前快照。
+
 **[8B 延迟信用方案 · Fast Mask 定总额，标准化 TRACE 定回拨比例](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ab027da1bba0f8389cebd6b26cf1bc175eb29f98/results/trace_share_20261230/README.md)** · [4B 离线复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ab027da1bba0f8389cebd6b26cf1bc175eb29f98/results/trace_share_20261230/EVIDENCE.zh.md) · [脚本](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ab027da1bba0f8389cebd6b26cf1bc175eb29f98/results/trace_share_20261230/inspect_share.py)
 
 建议先关闭 B0，保留等量 Immediate 对照。4B 的 182 个窗口只用于离线诊断，新 8B 方案尚未训练。
