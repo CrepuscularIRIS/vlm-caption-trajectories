@@ -1,6 +1,6 @@
 # VLM Caption Trajectories
 
-**[8B 每刀证据与三刀时间回波 · 完整方案](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1189a6b65169efede70111aeee5c56205b7a4024/results/evidence_trace8b_20261231_v1/PLAN.zh.md)** · [训练代码与复核](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1189a6b65169efede70111aeee5c56205b7a4024/results/evidence_trace8b_20261231_v1/README.md) · [剂量回放](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/1189a6b65169efede70111aeee5c56205b7a4024/results/evidence_trace8b_20261231_v1/README.zh.md)
+**[8B 每刀证据与三刀时间回波 · 完整方案](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/172fdea2b4be8aa725bb939589679f0fc0144272/results/evidence_trace8b_20261231_v1/PLAN.zh.md)** · [训练代码与复核](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/172fdea2b4be8aa725bb939589679f0fc0144272/results/evidence_trace8b_20261231_v1/README.md) · [剂量回放](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/172fdea2b4be8aa725bb939589679f0fc0144272/results/evidence_trace8b_20261231_v1/README.zh.md)
 
 8B SFT620 单臂，B0 关闭，双 Mask 开启，计划 51 步。使用真实请求和概率尺度，保留自然 rollout。此处发布训练前快照。
 
