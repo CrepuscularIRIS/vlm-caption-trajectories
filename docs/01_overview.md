@@ -1,5 +1,9 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+**[一次额外前向估计证据互补 · MedPACT 双路径提案](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/FOUR_STATE.zh.md)** · [公式实现](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/four_state.py) · [算术检验](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/test_four_state.py)
+
+保留真实下一刀，屏蔽当前回图，比较两种历史的后刀增益。仅为方法提案。
+
 **[即时证据与延迟信用 · Fast Mask 和统一单框 TRACE](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/README.md)** · [复算脚本](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/verify.py) · [延迟读分](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/delay.csv)
 
 本次以旧轨迹为基础，区分当前回图的证据价值与实际下一刀的标准化增益，未新增训练。

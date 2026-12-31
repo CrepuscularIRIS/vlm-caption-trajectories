@@ -1,5 +1,9 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+**[一次额外前向估计证据互补 · MedPACT 双路径提案](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/FOUR_STATE.zh.md)** · [公式实现](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/four_state.py) · [算术检验](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/test_four_state.py)
+
+即使最终读分落后，起点更低也可能产生正的反事实增益差。固定实际后刀无法测量前图改变选区的作用。
+
 **[即时证据与延迟信用 · Fast Mask 和统一单框 TRACE](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/README.md)** · [复算脚本](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/verify.py) · [延迟读分](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/delay.csv)
 
 单框 TRACE 在 4B 开发集的一步 Gold 标签上为 0.750，SFT 自然续裁为 0.533。前刀是否帮助选区仍需单独验证。

@@ -1,5 +1,7 @@
 # 变更记录
 
+**2026-12-30**　新增[四状态证据互补构造与算术检验](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/FOUR_STATE.zh.md)，未新增模型测量。
+
 **2026-12-30**　同步 [Fast Mask 与单框延迟增益的构造和复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/README.md)。保留此前训练与 AUROC 记录。
 
 **[2026-12-25 · 视觉信用分配实验与 AUROC 总表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/72e7be931c90915af3d7b74b364dc56b66778edd/results/credit_auroc_20261225/README.md)**
