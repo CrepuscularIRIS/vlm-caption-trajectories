@@ -1,5 +1,7 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+**[8B TRACE 延迟信用的证据边界](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ab027da1bba0f8389cebd6b26cf1bc175eb29f98/results/trace_share_20261230/README.md)**　0.750 来自 4B 选择题的一步引导排序。8B 自身动作和开放短答尚待验证。旧 RD+B0 同时改变了多项配置，无法据此归因于 B0。
+
 **[一次额外前向估计证据互补 · MedPACT 双路径提案](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/FOUR_STATE.zh.md)** · [公式实现](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/four_state.py) · [算术检验](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/test_four_state.py)
 
 即使最终读分落后，起点更低也可能产生正的反事实增益差。固定实际后刀无法测量前图改变选区的作用。

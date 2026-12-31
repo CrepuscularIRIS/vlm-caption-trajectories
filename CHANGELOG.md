@@ -1,5 +1,7 @@
 # 变更记录
 
+**2026-12-30**　补充[8B Fast Mask 与 TRACE 延迟信用方案](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ab027da1bba0f8389cebd6b26cf1bc175eb29f98/results/trace_share_20261230/README.md)及[回拨份额复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/ab027da1bba0f8389cebd6b26cf1bc175eb29f98/results/trace_share_20261230/EVIDENCE.zh.md)。未新增训练或轨迹。
+
 **2026-12-30**　新增[四状态证据互补构造与算术检验](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/239b0bee908b087eadcc2a727f82ce01fcfafc35/results/immediate_delay_20261230/FOUR_STATE.zh.md)，未新增模型测量。
 
 **2026-12-30**　同步 [Fast Mask 与单框延迟增益的构造和复算](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/README.md)。保留此前训练与 AUROC 记录。
