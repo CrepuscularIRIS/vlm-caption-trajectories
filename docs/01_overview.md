@@ -1,5 +1,9 @@
 # 实验报告（2026-10-24 起，11-05 更新）
 
+**[即时证据与延迟信用 · Fast Mask 和统一单框 TRACE](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/README.md)** · [复算脚本](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/verify.py) · [延迟读分](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/delay.csv)
+
+本次以旧轨迹为基础，区分当前回图的证据价值与实际下一刀的标准化增益，未新增训练。
+
 **[2026-12-25 · 视觉信用分配实验与 AUROC 总表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/72e7be931c90915af3d7b74b364dc56b66778edd/results/credit_auroc_20261225/README.md)**
 
 432 题，SFT 自主生成 3,456 条路径。同题同裁数的首刀分数加入后刀信息后从 0.519 升至 0.595，单独用第二刀正增益为 0.617。

@@ -1,5 +1,9 @@
 # 实验细节与已知问题（2026-10-26 起）
 
+**[即时证据与延迟信用 · Fast Mask 和统一单框 TRACE](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/README.md)** · [复算脚本](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/verify.py) · [延迟读分](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/7424ade1d7122e089785beb75e662ff2011c89ac/results/immediate_delay_20261230/delay.csv)
+
+单框 TRACE 在 4B 开发集的一步 Gold 标签上为 0.750，SFT 自然续裁为 0.533。前刀是否帮助选区仍需单独验证。
+
 **[2026-12-25 · 视觉信用分配实验与 AUROC 总表](https://github.com/CrepuscularIRIS/vlm-rl-signal-design/blob/72e7be931c90915af3d7b74b364dc56b66778edd/results/credit_auroc_20261225/README.md)**
 
 低清似然差使用固定请求。独立提案重答、换图自然续裁、终局排序是三个不同标签。整段似然差在 49 个 SFT Gold 命中请求中有 48 个为正，单用正号几乎全部放行。按视觉依赖条件回拨的训练尚未执行。
